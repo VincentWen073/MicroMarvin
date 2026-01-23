@@ -290,7 +290,6 @@ void HAL_I2C_MemRxCpltCallback(I2C_HandleTypeDef *hi2c) {
 void HAL_I2C_MemTxCpltCallback(I2C_HandleTypeDef *hi2c) {
     if (hi2c->Instance == I2C1) {
         oled_is_busy = 0;
-		HAL_GPIO_WritePin(LD2_GPIO_Port, LD2_Pin, GPIO_PIN_RESET);
     }
 }
 
@@ -494,7 +493,6 @@ int main(void)
 
 		// --- Task 3: OLED Refresh (DMA) ---
 		if (oled_need_refresh || HAL_GetTick() - last_oled_time > ss1306_interval) {
-			HAL_GPIO_WritePin(LD2_GPIO_Port, LD2_Pin, GPIO_PIN_SET);
 			set_up_screen_display();
 		    ssd1306_UpdateScreen_DMA();
 		    last_oled_time = HAL_GetTick();
