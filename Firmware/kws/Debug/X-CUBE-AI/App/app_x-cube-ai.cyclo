@@ -1,0 +1,15 @@
+../X-CUBE-AI/App/app_x-cube-ai.c:267:26:ai_mnetwork_handle	5
+../X-CUBE-AI/App/app_x-cube-ai.c:257:9:ai_mnetwork_is_valid	3
+../X-CUBE-AI/App/app_x-cube-ai.c:175:5:acquire_and_process_data	1
+../X-CUBE-AI/App/app_x-cube-ai.c:187:5:post_process	1
+../X-CUBE-AI/App/app_x-cube-ai.c:202:6:MX_X_CUBE_AI_Init	1
+../X-CUBE-AI/App/app_x-cube-ai.c:208:6:MX_X_CUBE_AI_Process	1
+../X-CUBE-AI/App/app_x-cube-ai.c:290:13:ai_mnetwork_find	5
+../X-CUBE-AI/App/app_x-cube-ai.c:307:10:ai_mnetwork_create	6
+../X-CUBE-AI/App/app_x-cube-ai.c:349:11:ai_mnetwork_destroy	5
+../X-CUBE-AI/App/app_x-cube-ai.c:364:9:ai_mnetwork_get_report	2
+../X-CUBE-AI/App/app_x-cube-ai.c:375:10:ai_mnetwork_get_error	2
+../X-CUBE-AI/App/app_x-cube-ai.c:390:9:ai_mnetwork_init	3
+../X-CUBE-AI/App/app_x-cube-ai.c:407:8:ai_mnetwork_run	2
+../X-CUBE-AI/App/app_x-cube-ai.c:419:8:ai_mnetwork_forward	2
+../X-CUBE-AI/App/app_x-cube-ai.c:430:6:ai_mnetwork_get_private_handle	4

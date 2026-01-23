@@ -1,0 +1,31 @@
+# --- STM32 Build Artifacts ---
+Firmware/Debug/
+Firmware/Release/
+Firmware/build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.su
+*.list
+
+# --- Python & IDE ---
+__pycache__/
+.venv/
+venv/
+.idea/
+.vscode/
+*.py[cod]
+
+# --- Dataset & Models (Important!) ---
+dataset/raw/
+dataset/processed/
+*.npy
+*.npz
+*.wav
+
+# --- OS Trash ---
+.DS_Store
+Thumbs.db
