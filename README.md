@@ -10,6 +10,9 @@ Unlike typical demos, MicroMarvin ensures that the AI model "hears" the exact sa
 ![AI](https://img.shields.io/badge/Framework-X--CUBE--AI-orange.svg)
 ![DSP](https://img.shields.io/badge/DSP-CMSIS--DSP-green.svg)
 
+<video src="https://github.com/user-attachments/assets/2774a4e5-861c-4486-97da-d8788f8fca1a" style="max-width: 600px;">
+</video>
+
 ---
 
 ## Key Engineering Highlights
