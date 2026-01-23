@@ -12,7 +12,7 @@ Unlike typical demos, MicroMarvin ensures that the AI model "hears" the exact sa
 
 ---
 
-## ✨ Key Engineering Highlights
+## Key Engineering Highlights
 
 ### 1. Bit-Exact DSP Pipeline 
 The most significant challenge in embedded AI is feature mismatch. MicroMarvin solves this via a custom-aligned MFCC pipeline:
@@ -21,7 +21,7 @@ The most significant challenge in embedded AI is feature mismatch. MicroMarvin s
 *   **Dual-End Simulation**: A custom Python simulator replicates the hardware's packed FFT format and merging of DC/Nyquist frequencies, ensuring **0% feature drift**.
 *   **Noise Floor Squashing**: Synchronized threshold logic ($0.0156$ / $512$ in int16) prevents the amplification of ambient noise by the `AbsMax` normalizer.
 
-### 2. Full-Async Architecture ⚡
+### 2. Full-Async Architecture 
 Zero-blocking I/O design ensures the AI engine never starves for CPU cycles:
 *   **Audio**: Non-stop 16kHz sampling via **I2S DMA** with double-buffering.
 *   **Display**: **I2C DMA** for SSD1306 OLED (400kHz Fast Mode) using Horizontal Addressing. Full screen refresh takes **24.6ms** with **0% CPU load**.
@@ -40,6 +40,7 @@ Tested on **STM32F446RE @ 180MHz**.
 | **Wake Word (Marvin)** | **INT8** | **96.49%** |
 | **Command KWS** | Float32 | 93.94% |
 | **Command KWS** | **INT8** | **93.61%** |
+
 ![Confusion_matrix](Docs/confusion_matrix.png)
 
 ### 2. Inference & DSP Latency (Total Cycle Budget: 32ms)
@@ -57,7 +58,7 @@ Tested on **STM32F446RE @ 180MHz**.
 | **RAM** (Statics + Buffers) | 79,928 B | ~78 KB | 61.0% |
 
 ---
-## 🧠 Model & DSP Architecture
+##  Model & DSP Architecture
 
 ### 1. The DSP Pipeline (Bit-Exact Engine)
 To ensure high inference accuracy on the MCU, the data preprocessing pipeline is strictly aligned between Python and C.
